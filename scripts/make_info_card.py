@@ -48,11 +48,11 @@ ROWS = [
     ("kv", "Backend", "Python, FastAPI, Jinja2, REST APIs"),
     ("kv", "Frontend", "JavaScript, Lit"),
     ("kv", "Data", "SQL Server, Redis, DuckDB, Databricks"),
-    ("kv", "Tooling", "GitHub Actions, Azure App Insights, Git"),
+    ("kv", "Tooling", "GitHub Actions, Git"),
     ("gap",),
     ("sec", "Highlights"),
     ("bul", "Built bulk ASN & order-feedback workflows in prod"),
-    ("bul", "GPA 3.75/4.0 · President's & Dean's List"),
+    ("bul", "GPA 3.66/4.0 · Dean's List"),
 ]
 
 
